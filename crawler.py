@@ -6,7 +6,7 @@ from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup, Tag
 
-/**
+"""
 # Created by [안시은], 2025
 # Part of Team Project: beready
 # License: MIT
@@ -14,7 +14,7 @@ PKNU 라일락 주간식단표 크롤러 (requests + BeautifulSoup, 최종)
 - 목록(https://www.pknu.ac.kr/main/399)에서 최신 글 자동 진입
 - 상세 페이지 첫 라일락 주간 표에서 '중식' 5일치 파싱
 - SQLite: cafeteria.db / lilac_menu(day_text, menu)
-/*
+"""
 
 LIST_URL = "https://www.pknu.ac.kr/main/399"
 DB_PATH  = "cafeteria.db"
